@@ -49,3 +49,5 @@ while True:
         break
     else:
         print("Erreur : choix invalide.")
+    elif choix == "5":
+    supprimer_tache(taches)
