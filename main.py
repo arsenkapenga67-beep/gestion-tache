@@ -47,6 +47,7 @@ while True:
     elif choix == "0":
         print("Au revoir !")
         break
+        
     else:
         print("Erreur : choix invalide.")
     elif choix == "5":
